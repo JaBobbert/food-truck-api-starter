@@ -13,5 +13,5 @@ public interface TruckRepository extends JpaRepository<Truck, Integer> {
 
     List<Truck> findByCityIgnoreCaseAndFoodTypeIgnoreCase(String city, String food);
 
-    boolean existsByNameIgnoreCaseAndCityIgnoreCaseAndFoodTypeIgnoreCase(String name, String city, int truckId);
+    boolean existsByNameIgnoreCaseAndCityIgnoreCaseAndTruckIdNot(String name, String city, int truckId);
 }

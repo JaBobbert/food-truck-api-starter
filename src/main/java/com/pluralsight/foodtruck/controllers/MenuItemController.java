@@ -10,7 +10,7 @@ import org.springframework.web.server.ResponseStatusException;
 import java.util.List;
 
 @RestController
-@RequestMapping(" /menu-items")
+@RequestMapping("/menu-items")
 @CrossOrigin
 public class MenuItemController {
     private MenuItemService menuItemService;
@@ -33,7 +33,7 @@ public class MenuItemController {
         return item;
     }
 
-    @GetMapping
+    @PostMapping
     public ResponseEntity<MenuItem> create(@RequestBody MenuItem menuItem) {
         MenuItem saved = menuItemService.create(menuItem);
         return ResponseEntity.status(HttpStatus.CREATED).body(saved);
