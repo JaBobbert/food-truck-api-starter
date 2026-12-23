@@ -54,7 +54,7 @@ public class TruckService {
 
         existing.setName(truck.getName());
         existing.setCity(truck.getCity());
-        existing.setFoodType(truck.getFoodType());
+        existing.setFoodType(existing.getFoodType());
         existing.setDescription(truck.getDescription());
         return truckRepository.save(existing);
     }
