@@ -52,10 +52,9 @@ public class TruckService {
             return null;
         }
 
-        // PUT replaces the truck: copy every field from the request
         existing.setName(truck.getName());
         existing.setCity(truck.getCity());
-        existing.setFoodType(existing.getFoodType());
+        existing.setFoodType(truck.getFoodType());
         existing.setDescription(truck.getDescription());
         return truckRepository.save(existing);
     }
